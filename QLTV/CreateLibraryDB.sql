@@ -81,9 +81,23 @@ CREATE TABLE BorrowRecord (
 );
 GO
 
+-- 7. Bảng Tài khoản
+CREATE TABLE Account (
+    AccountID INT IDENTITY(1,1) PRIMARY KEY,
+    Username NVARCHAR(50) NOT NULL UNIQUE,
+    Password NVARCHAR(250) NOT NULL,
+    Role NVARCHAR(20) DEFAULT 'User'
+);
+GO
+
 -- ============================================
 -- DỮ LIỆU MẪU
 -- ============================================
+
+-- Tài khoản Admin mặc định
+INSERT INTO Account (Username, Password, Role) VALUES
+('admin', 'abc@123', 'Admin');
+GO
 
 -- Thể loại sách
 INSERT INTO Category (CategoryName, Description) VALUES 
