@@ -73,9 +73,9 @@ namespace QLTV
                                         MessageBoxButtons.OK,
                                         MessageBoxIcon.Information);
                         
-                        // Lưu lại thông tin session nếu cần thiết ở đây, ví dụ role
-                        // AppSession.CurrentUser = account;
-                        
+                        // Lưu thông tin tài khoản đăng nhập vào phiên làm việc
+                        AppSession.CurrentAccount = account;
+
                         this.DialogResult = DialogResult.OK;
                         this.Close();
                     }

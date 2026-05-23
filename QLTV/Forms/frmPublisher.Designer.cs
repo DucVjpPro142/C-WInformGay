@@ -63,35 +63,35 @@
             this.tlpRoot.Controls.Add(this.tlpContent, 0, 1);
             this.tlpRoot.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tlpRoot.Location = new System.Drawing.Point(0, 0);
-            this.tlpRoot.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpRoot.Margin = new System.Windows.Forms.Padding(1);
             this.tlpRoot.Name = "tlpRoot";
             this.tlpRoot.RowCount = 2;
-            this.tlpRoot.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 75F));
+            this.tlpRoot.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 50F));
             this.tlpRoot.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpRoot.Size = new System.Drawing.Size(1624, 846);
+            this.tlpRoot.Size = new System.Drawing.Size(1083, 564);
             this.tlpRoot.TabIndex = 0;
             // 
             // pnlHeader
             // 
-            this.pnlHeader.Controls.Add(this.lblTitle);
             this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(128)))), ((int)(((byte)(185)))));
+            this.pnlHeader.Controls.Add(this.lblTitle);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlHeader.Location = new System.Drawing.Point(5, 5);
-            this.pnlHeader.Margin = new System.Windows.Forms.Padding(2);
+            this.pnlHeader.Location = new System.Drawing.Point(4, 4);
+            this.pnlHeader.Margin = new System.Windows.Forms.Padding(1);
             this.pnlHeader.Name = "pnlHeader";
-            this.pnlHeader.Size = new System.Drawing.Size(1614, 71);
+            this.pnlHeader.Size = new System.Drawing.Size(1075, 48);
             this.pnlHeader.TabIndex = 0;
             // 
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
-            this.lblTitle.Location = new System.Drawing.Point(0, 0);
-            this.lblTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTitle.Location = new System.Drawing.Point(0, 0);
+            this.lblTitle.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Padding = new System.Windows.Forms.Padding(11, 8, 0, 0);
-            this.lblTitle.Size = new System.Drawing.Size(330, 37);
+            this.lblTitle.Padding = new System.Windows.Forms.Padding(7, 5, 0, 0);
+            this.lblTitle.Size = new System.Drawing.Size(210, 26);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "QUẢN LÝ NHÀ XUẤT BẢN";
             // 
@@ -103,11 +103,11 @@
             this.tlpContent.Controls.Add(this.tlpLeft, 0, 0);
             this.tlpContent.Controls.Add(this.tlpRight, 1, 0);
             this.tlpContent.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpContent.Location = new System.Drawing.Point(5, 83);
-            this.tlpContent.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpContent.Location = new System.Drawing.Point(4, 57);
+            this.tlpContent.Margin = new System.Windows.Forms.Padding(1);
             this.tlpContent.Name = "tlpContent";
-            this.tlpContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
-            this.tlpContent.Size = new System.Drawing.Size(1614, 758);
+            this.tlpContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 13F));
+            this.tlpContent.Size = new System.Drawing.Size(1075, 503);
             this.tlpContent.TabIndex = 1;
             // 
             // tlpLeft
@@ -117,13 +117,13 @@
             this.tlpLeft.Controls.Add(this.tlpInputs, 0, 0);
             this.tlpLeft.Controls.Add(this.tlpButtons, 0, 1);
             this.tlpLeft.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpLeft.Location = new System.Drawing.Point(2, 2);
-            this.tlpLeft.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpLeft.Location = new System.Drawing.Point(1, 1);
+            this.tlpLeft.Margin = new System.Windows.Forms.Padding(1);
             this.tlpLeft.Name = "tlpLeft";
             this.tlpLeft.RowCount = 2;
             this.tlpLeft.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpLeft.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 165F));
-            this.tlpLeft.Size = new System.Drawing.Size(641, 754);
+            this.tlpLeft.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 110F));
+            this.tlpLeft.Size = new System.Drawing.Size(428, 501);
             this.tlpLeft.TabIndex = 0;
             // 
             // tlpInputs
@@ -140,94 +140,94 @@
             this.tlpInputs.Controls.Add(this.txtPhone, 1, 2);
             this.tlpInputs.Controls.Add(this.txtEmail, 1, 3);
             this.tlpInputs.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpInputs.Location = new System.Drawing.Point(2, 2);
-            this.tlpInputs.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpInputs.Location = new System.Drawing.Point(1, 1);
+            this.tlpInputs.Margin = new System.Windows.Forms.Padding(1);
             this.tlpInputs.Name = "tlpInputs";
             this.tlpInputs.RowCount = 4;
-            this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 60F));
-            this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 60F));
-            this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 60F));
+            this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
+            this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
+            this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
             this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpInputs.Size = new System.Drawing.Size(637, 585);
+            this.tlpInputs.Size = new System.Drawing.Size(426, 389);
             this.tlpInputs.TabIndex = 0;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(2, 0);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label1.Location = new System.Drawing.Point(1, 0);
+            this.label1.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(151, 29);
+            this.label1.Size = new System.Drawing.Size(60, 21);
             this.label1.TabIndex = 0;
             this.label1.Text = "Địa chỉ:";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(2, 60);
-            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label2.Location = new System.Drawing.Point(1, 40);
+            this.label2.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(124, 29);
+            this.label2.Size = new System.Drawing.Size(150, 21);
             this.label2.TabIndex = 1;
             this.label2.Text = "Tên nhà xuất bản (*):";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(2, 120);
-            this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label3.Location = new System.Drawing.Point(1, 80);
+            this.label3.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(159, 29);
+            this.label3.Size = new System.Drawing.Size(104, 21);
             this.label3.TabIndex = 2;
             this.label3.Text = "Số điện thoại:";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(2, 180);
-            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label4.Location = new System.Drawing.Point(1, 120);
+            this.label4.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(80, 29);
+            this.label4.Size = new System.Drawing.Size(137, 21);
             this.label4.TabIndex = 3;
             this.label4.Text = "Tìm kiếm tên NXB:";
             // 
             // txtPublisherName
             // 
             this.txtPublisherName.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtPublisherName.Location = new System.Drawing.Point(165, 2);
-            this.txtPublisherName.Margin = new System.Windows.Forms.Padding(2);
+            this.txtPublisherName.Location = new System.Drawing.Point(153, 1);
+            this.txtPublisherName.Margin = new System.Windows.Forms.Padding(1);
             this.txtPublisherName.Name = "txtPublisherName";
-            this.txtPublisherName.Size = new System.Drawing.Size(470, 35);
+            this.txtPublisherName.Size = new System.Drawing.Size(272, 29);
             this.txtPublisherName.TabIndex = 4;
             this.txtPublisherName.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtPublisherName_KeyDown);
             // 
             // txtAddress
             // 
             this.txtAddress.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtAddress.Location = new System.Drawing.Point(165, 62);
-            this.txtAddress.Margin = new System.Windows.Forms.Padding(2);
+            this.txtAddress.Location = new System.Drawing.Point(153, 41);
+            this.txtAddress.Margin = new System.Windows.Forms.Padding(1);
             this.txtAddress.Name = "txtAddress";
-            this.txtAddress.Size = new System.Drawing.Size(470, 35);
+            this.txtAddress.Size = new System.Drawing.Size(272, 29);
             this.txtAddress.TabIndex = 5;
             this.txtAddress.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtAddress_KeyDown);
             // 
             // txtPhone
             // 
             this.txtPhone.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtPhone.Location = new System.Drawing.Point(165, 122);
-            this.txtPhone.Margin = new System.Windows.Forms.Padding(2);
+            this.txtPhone.Location = new System.Drawing.Point(153, 81);
+            this.txtPhone.Margin = new System.Windows.Forms.Padding(1);
             this.txtPhone.Name = "txtPhone";
-            this.txtPhone.Size = new System.Drawing.Size(470, 35);
+            this.txtPhone.Size = new System.Drawing.Size(272, 29);
             this.txtPhone.TabIndex = 6;
             this.txtPhone.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtPhone_KeyDown);
             // 
             // txtEmail
             // 
             this.txtEmail.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtEmail.Location = new System.Drawing.Point(165, 182);
-            this.txtEmail.Margin = new System.Windows.Forms.Padding(2);
+            this.txtEmail.Location = new System.Drawing.Point(153, 121);
+            this.txtEmail.Margin = new System.Windows.Forms.Padding(1);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(470, 35);
+            this.txtEmail.Size = new System.Drawing.Size(272, 29);
             this.txtEmail.TabIndex = 7;
             this.txtEmail.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtEmail_KeyDown);
             // 
@@ -244,22 +244,22 @@
             this.tlpButtons.Controls.Add(this.btnCancel, 1, 1);
             this.tlpButtons.Controls.Add(this.btnClose, 2, 1);
             this.tlpButtons.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpButtons.Location = new System.Drawing.Point(2, 591);
-            this.tlpButtons.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpButtons.Location = new System.Drawing.Point(1, 392);
+            this.tlpButtons.Margin = new System.Windows.Forms.Padding(1);
             this.tlpButtons.Name = "tlpButtons";
             this.tlpButtons.RowCount = 2;
             this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tlpButtons.Size = new System.Drawing.Size(637, 161);
+            this.tlpButtons.Size = new System.Drawing.Size(426, 108);
             this.tlpButtons.TabIndex = 1;
             // 
             // btnNew
             // 
             this.btnNew.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnNew.Location = new System.Drawing.Point(84, 7);
-            this.btnNew.Margin = new System.Windows.Forms.Padding(2);
+            this.btnNew.Location = new System.Drawing.Point(33, 5);
+            this.btnNew.Margin = new System.Windows.Forms.Padding(1);
             this.btnNew.Name = "btnNew";
-            this.btnNew.Size = new System.Drawing.Size(44, 65);
+            this.btnNew.Size = new System.Drawing.Size(74, 43);
             this.btnNew.TabIndex = 0;
             this.btnNew.Tag = "select";
             this.btnNew.Text = "Thêm mới";
@@ -268,10 +268,10 @@
             // btnEdit
             // 
             this.btnEdit.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnEdit.Location = new System.Drawing.Point(296, 7);
-            this.btnEdit.Margin = new System.Windows.Forms.Padding(2);
+            this.btnEdit.Location = new System.Drawing.Point(171, 5);
+            this.btnEdit.Margin = new System.Windows.Forms.Padding(1);
             this.btnEdit.Name = "btnEdit";
-            this.btnEdit.Size = new System.Drawing.Size(44, 65);
+            this.btnEdit.Size = new System.Drawing.Size(80, 43);
             this.btnEdit.TabIndex = 1;
             this.btnEdit.Tag = "select";
             this.btnEdit.Text = "Sửa";
@@ -280,10 +280,10 @@
             // btnDelete
             // 
             this.btnDelete.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnDelete.Location = new System.Drawing.Point(508, 7);
-            this.btnDelete.Margin = new System.Windows.Forms.Padding(2);
+            this.btnDelete.Location = new System.Drawing.Point(315, 5);
+            this.btnDelete.Margin = new System.Windows.Forms.Padding(1);
             this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Size = new System.Drawing.Size(45, 65);
+            this.btnDelete.Size = new System.Drawing.Size(77, 43);
             this.btnDelete.TabIndex = 2;
             this.btnDelete.Tag = "select";
             this.btnDelete.Text = "Xóa";
@@ -292,10 +292,10 @@
             // btnSave
             // 
             this.btnSave.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnSave.Location = new System.Drawing.Point(84, 88);
-            this.btnSave.Margin = new System.Windows.Forms.Padding(2);
+            this.btnSave.Location = new System.Drawing.Point(31, 59);
+            this.btnSave.Margin = new System.Windows.Forms.Padding(1);
             this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(44, 65);
+            this.btnSave.Size = new System.Drawing.Size(79, 43);
             this.btnSave.TabIndex = 3;
             this.btnSave.Tag = "confirm";
             this.btnSave.Text = "Lưu";
@@ -304,10 +304,10 @@
             // btnCancel
             // 
             this.btnCancel.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnCancel.Location = new System.Drawing.Point(296, 88);
-            this.btnCancel.Margin = new System.Windows.Forms.Padding(2);
+            this.btnCancel.Location = new System.Drawing.Point(167, 59);
+            this.btnCancel.Margin = new System.Windows.Forms.Padding(1);
             this.btnCancel.Name = "btnCancel";
-            this.btnCancel.Size = new System.Drawing.Size(44, 65);
+            this.btnCancel.Size = new System.Drawing.Size(88, 43);
             this.btnCancel.TabIndex = 4;
             this.btnCancel.Tag = "confirm";
             this.btnCancel.Text = "Bỏ qua";
@@ -316,10 +316,10 @@
             // btnClose
             // 
             this.btnClose.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnClose.Location = new System.Drawing.Point(508, 88);
-            this.btnClose.Margin = new System.Windows.Forms.Padding(2);
+            this.btnClose.Location = new System.Drawing.Point(315, 59);
+            this.btnClose.Margin = new System.Windows.Forms.Padding(1);
             this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(45, 65);
+            this.btnClose.Size = new System.Drawing.Size(78, 43);
             this.btnClose.TabIndex = 5;
             this.btnClose.Text = "Đóng";
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
@@ -331,13 +331,13 @@
             this.tlpRight.Controls.Add(this.tlpSearch, 0, 0);
             this.tlpRight.Controls.Add(this.pnlGrid, 0, 1);
             this.tlpRight.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpRight.Location = new System.Drawing.Point(647, 2);
-            this.tlpRight.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpRight.Location = new System.Drawing.Point(431, 1);
+            this.tlpRight.Margin = new System.Windows.Forms.Padding(1);
             this.tlpRight.Name = "tlpRight";
             this.tlpRight.RowCount = 2;
-            this.tlpRight.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 120F));
+            this.tlpRight.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 80F));
             this.tlpRight.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpRight.Size = new System.Drawing.Size(965, 754);
+            this.tlpRight.Size = new System.Drawing.Size(643, 501);
             this.tlpRight.TabIndex = 1;
             // 
             // tlpSearch
@@ -349,14 +349,15 @@
             this.tlpSearch.Controls.Add(this.label5, 0, 1);
             this.tlpSearch.Controls.Add(this.txtSearch, 1, 1);
             this.tlpSearch.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpSearch.Location = new System.Drawing.Point(2, 2);
-            this.tlpSearch.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpSearch.Location = new System.Drawing.Point(1, 1);
+            this.tlpSearch.Margin = new System.Windows.Forms.Padding(1);
             this.tlpSearch.Name = "tlpSearch";
             this.tlpSearch.RowCount = 2;
-            this.tlpSearch.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 60F));
+            this.tlpSearch.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
             this.tlpSearch.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpSearch.Size = new System.Drawing.Size(961, 116);
+            this.tlpSearch.Size = new System.Drawing.Size(641, 78);
             this.tlpSearch.TabIndex = 0;
+            this.tlpSearch.Paint += new System.Windows.Forms.PaintEventHandler(this.tlpSearch_Paint);
             // 
             // tlbSearchOptions
             // 
@@ -366,19 +367,19 @@
             this.tlbSearchOptions.Controls.Add(this.rdoPublisherName, 0, 0);
             this.tlbSearchOptions.Controls.Add(this.rdoPhone, 1, 0);
             this.tlbSearchOptions.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlbSearchOptions.Location = new System.Drawing.Point(125, 2);
-            this.tlbSearchOptions.Margin = new System.Windows.Forms.Padding(2);
+            this.tlbSearchOptions.Location = new System.Drawing.Point(77, 1);
+            this.tlbSearchOptions.Margin = new System.Windows.Forms.Padding(1);
             this.tlbSearchOptions.Name = "tlbSearchOptions";
-            this.tlbSearchOptions.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 56F));
-            this.tlbSearchOptions.Size = new System.Drawing.Size(834, 56);
+            this.tlbSearchOptions.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 38F));
+            this.tlbSearchOptions.Size = new System.Drawing.Size(563, 38);
             this.tlbSearchOptions.TabIndex = 0;
             // 
             // rdoPublisherName
             // 
-            this.rdoPublisherName.Location = new System.Drawing.Point(2, 2);
-            this.rdoPublisherName.Margin = new System.Windows.Forms.Padding(2);
+            this.rdoPublisherName.Location = new System.Drawing.Point(1, 1);
+            this.rdoPublisherName.Margin = new System.Windows.Forms.Padding(1);
             this.rdoPublisherName.Name = "rdoPublisherName";
-            this.rdoPublisherName.Size = new System.Drawing.Size(38, 18);
+            this.rdoPublisherName.Size = new System.Drawing.Size(25, 12);
             this.rdoPublisherName.TabIndex = 0;
             this.rdoPublisherName.TabStop = true;
             this.rdoPublisherName.Tag = "AlwaysEnable";
@@ -386,10 +387,10 @@
             // 
             // rdoPhone
             // 
-            this.rdoPhone.Location = new System.Drawing.Point(419, 2);
-            this.rdoPhone.Margin = new System.Windows.Forms.Padding(2);
+            this.rdoPhone.Location = new System.Drawing.Point(282, 1);
+            this.rdoPhone.Margin = new System.Windows.Forms.Padding(1);
             this.rdoPhone.Name = "rdoPhone";
-            this.rdoPhone.Size = new System.Drawing.Size(38, 18);
+            this.rdoPhone.Size = new System.Drawing.Size(25, 12);
             this.rdoPhone.TabIndex = 1;
             this.rdoPhone.Tag = "AlwaysEnable";
             this.rdoPhone.Text = "TÃ¬m kiáº¿m theo SÄT";
@@ -397,20 +398,21 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(2, 60);
-            this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label5.Location = new System.Drawing.Point(1, 40);
+            this.label5.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(119, 29);
+            this.label5.Size = new System.Drawing.Size(74, 21);
             this.label5.TabIndex = 1;
-            this.label5.Text = "TÃ¬m kiáº¿m:";
+            this.label5.Text = "Tìm kiếm";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
             // txtSearch
             // 
             this.txtSearch.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtSearch.Location = new System.Drawing.Point(125, 62);
-            this.txtSearch.Margin = new System.Windows.Forms.Padding(2);
+            this.txtSearch.Location = new System.Drawing.Point(77, 41);
+            this.txtSearch.Margin = new System.Windows.Forms.Padding(1);
             this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(834, 35);
+            this.txtSearch.Size = new System.Drawing.Size(563, 29);
             this.txtSearch.TabIndex = 2;
             this.txtSearch.Tag = "AlwaysEnable";
             this.txtSearch.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtSearch_KeyDown);
@@ -419,10 +421,10 @@
             // 
             this.pnlGrid.Controls.Add(this.dgvPublisher);
             this.pnlGrid.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlGrid.Location = new System.Drawing.Point(2, 122);
-            this.pnlGrid.Margin = new System.Windows.Forms.Padding(2);
+            this.pnlGrid.Location = new System.Drawing.Point(1, 81);
+            this.pnlGrid.Margin = new System.Windows.Forms.Padding(1);
             this.pnlGrid.Name = "pnlGrid";
-            this.pnlGrid.Size = new System.Drawing.Size(961, 630);
+            this.pnlGrid.Size = new System.Drawing.Size(641, 419);
             this.pnlGrid.TabIndex = 1;
             // 
             // dgvPublisher
@@ -430,23 +432,23 @@
             this.dgvPublisher.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvPublisher.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgvPublisher.Location = new System.Drawing.Point(0, 0);
-            this.dgvPublisher.Margin = new System.Windows.Forms.Padding(2);
+            this.dgvPublisher.Margin = new System.Windows.Forms.Padding(1);
             this.dgvPublisher.Name = "dgvPublisher";
             this.dgvPublisher.RowHeadersWidth = 62;
-            this.dgvPublisher.Size = new System.Drawing.Size(961, 630);
+            this.dgvPublisher.Size = new System.Drawing.Size(641, 419);
             this.dgvPublisher.TabIndex = 0;
             this.dgvPublisher.SelectionChanged += new System.EventHandler(this.dgvPublisher_SelectionChanged);
             // 
             // frmPublisher
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(144F, 144F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1624, 846);
+            this.ClientSize = new System.Drawing.Size(1083, 564);
             this.Controls.Add(this.tlpRoot);
             this.Font = new System.Drawing.Font("Segoe UI", 12F);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(2);
+            this.Margin = new System.Windows.Forms.Padding(1);
             this.Name = "frmPublisher";
             this.Text = "frmPublisher";
             this.Load += new System.EventHandler(this.frmPublisher_Load);

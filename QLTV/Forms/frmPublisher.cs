@@ -46,46 +46,62 @@ namespace QLTV
         {
             if (dgvPublisher.CurrentRow == null) return;
             if (UIService.ConfirmDelete() == false) return;
+
             int publisherID = GetCurrentID();
+
             if (IsUsed(publisherID))
             {
-                MessageBox.Show("KhÃ´ng thá»ƒ xÃ³a NXB nÃ y vÃ¬ Ä‘Ã£ cÃ³ sÃ¡ch liÃªn quan!",
-                    "ThÃ´ng bÃ¡o", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Không thể xóa NXB này vì đã có sách liên quan!",
+                    "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
+
             DeleteData(publisherID);
             LoadData();
         }
+
         private void btnSave_Click(object sender, EventArgs e)
         {
             if (!ValidateInput()) return;
+
             string publisherName = txtPublisherName.Text.Trim();
             string address = txtAddress.Text.Trim();
             string phone = txtPhone.Text;
             string email = txtEmail.Text;
+
             if (_saveMode == SaveMode.Insert)
             {
                 if (NameExists(publisherName))
                 {
-                    MessageBox.Show("TÃªn nhÃ  xuáº¥t báº£n Ä‘Ã£ tá»“n táº¡i!", "ThÃ´ng bÃ¡o", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show("Tên nhà xuất bản đã tồn tại!",
+                        "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
                     txtPublisherName.Focus();
                     return;
                 }
+
                 InsertData(publisherName, address, phone, email);
             }
             else
             {
                 if (dgvPublisher.CurrentRow == null) return;
+
                 int publisherID = GetCurrentID();
+
                 if (NameExists(publisherName, publisherID))
                 {
-                    MessageBox.Show("TÃªn nhÃ  xuáº¥t báº£n Ä‘Ã£ tá»“n táº¡i!", "ThÃ´ng bÃ¡o", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show("Tên nhà xuất bản đã tồn tại!",
+                        "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
                     txtPublisherName.Focus();
                     return;
                 }
+
                 UpdateData(publisherID, publisherName, address, phone, email);
             }
+
             LoadData();
+
             UIService.SetInputsEnabled(this, false);
             UIService.SetButtonsEnabled(this, false);
         }
@@ -107,9 +123,9 @@ namespace QLTV
         private void txtEmail_KeyDown(object sender, KeyEventArgs e) { UIService.MoveFocus((Control)sender, e); }
         private bool ValidateInput()
         {
-            if (!UIService.Require(txtPublisherName, "YÃªu cáº§u pháº£i nháº­p tÃªn nhÃ  xuáº¥t báº£n!")) return false;
-            if (!UIService.Require(txtAddress, "YÃªu cáº§u pháº£i nháº­p Ä‘á»‹a chá»‰!")) return false;
-            if (!UIService.Require(txtPhone, "YÃªu cáº§u pháº£i nháº­p Ä‘iá»‡n thoáº¡i!")) return false;
+            if (!UIService.Require(txtPublisherName, "Yêu cầu phải nhập tên nhà xuất bản!")) return false;
+            if (!UIService.Require(txtAddress, "Yêu cầu phải nhập địa chỉ!")) return false;
+            if (!UIService.Require(txtPhone, "Yêu cầu phải nhập điện thoại!")) return false;
             return true;
         }
         private bool IsUsed(int publisherID) { return publisherService.IsUsed(publisherID); }
@@ -144,6 +160,16 @@ namespace QLTV
             if (dgvPublisher.CurrentRow == null) return 0;
             int row = dgvPublisher.CurrentRow.Index;
             return Convert.ToInt32(dgvPublisher.Rows[row].Cells["PublisherID"].Value);
+        }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void tlpSearch_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

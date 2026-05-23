@@ -52,31 +52,31 @@ namespace QLTV
             this.dgvCategory.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvCategory.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgvCategory.Location = new System.Drawing.Point(0, 0);
-            this.dgvCategory.Margin = new System.Windows.Forms.Padding(2);
+            this.dgvCategory.Margin = new System.Windows.Forms.Padding(1);
             this.dgvCategory.Name = "dgvCategory";
             this.dgvCategory.RowHeadersWidth = 82;
             this.dgvCategory.RowTemplate.Height = 33;
-            this.dgvCategory.Size = new System.Drawing.Size(654, 479);
+            this.dgvCategory.Size = new System.Drawing.Size(436, 318);
             this.dgvCategory.TabIndex = 0;
             this.dgvCategory.SelectionChanged += new System.EventHandler(this.dgvCategory_SelectionChanged);
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(2, 0);
-            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label4.Location = new System.Drawing.Point(1, 0);
+            this.label4.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(242, 29);
+            this.label4.Size = new System.Drawing.Size(158, 21);
             this.label4.TabIndex = 0;
             this.label4.Text = "Tìm kiếm tên thể loại:";
             // 
             // txtSearch
             // 
             this.txtSearch.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtSearch.Location = new System.Drawing.Point(248, 2);
-            this.txtSearch.Margin = new System.Windows.Forms.Padding(2);
+            this.txtSearch.Location = new System.Drawing.Point(161, 1);
+            this.txtSearch.Margin = new System.Windows.Forms.Padding(1);
             this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(404, 35);
+            this.txtSearch.Size = new System.Drawing.Size(274, 29);
             this.txtSearch.TabIndex = 1;
             this.txtSearch.Tag = "AlwaysEnable";
             this.txtSearch.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtSearch_KeyDown);
@@ -89,12 +89,12 @@ namespace QLTV
             this.tlpSearch.Controls.Add(this.label4, 0, 0);
             this.tlpSearch.Controls.Add(this.txtSearch, 1, 0);
             this.tlpSearch.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpSearch.Location = new System.Drawing.Point(2, 2);
-            this.tlpSearch.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpSearch.Location = new System.Drawing.Point(1, 1);
+            this.tlpSearch.Margin = new System.Windows.Forms.Padding(1);
             this.tlpSearch.Name = "tlpSearch";
             this.tlpSearch.RowCount = 1;
             this.tlpSearch.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpSearch.Size = new System.Drawing.Size(654, 41);
+            this.tlpSearch.Size = new System.Drawing.Size(436, 28);
             this.tlpSearch.TabIndex = 0;
             // 
             // tlpRight
@@ -104,23 +104,23 @@ namespace QLTV
             this.tlpRight.Controls.Add(this.tlpSearch, 0, 0);
             this.tlpRight.Controls.Add(this.pnlGrid, 0, 1);
             this.tlpRight.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpRight.Location = new System.Drawing.Point(442, 2);
-            this.tlpRight.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpRight.Location = new System.Drawing.Point(294, 1);
+            this.tlpRight.Margin = new System.Windows.Forms.Padding(1);
             this.tlpRight.Name = "tlpRight";
             this.tlpRight.RowCount = 2;
-            this.tlpRight.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 45F));
+            this.tlpRight.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 30F));
             this.tlpRight.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpRight.Size = new System.Drawing.Size(658, 528);
+            this.tlpRight.Size = new System.Drawing.Size(438, 350);
             this.tlpRight.TabIndex = 1;
             // 
             // pnlGrid
             // 
             this.pnlGrid.Controls.Add(this.dgvCategory);
             this.pnlGrid.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlGrid.Location = new System.Drawing.Point(2, 47);
-            this.pnlGrid.Margin = new System.Windows.Forms.Padding(2);
+            this.pnlGrid.Location = new System.Drawing.Point(1, 31);
+            this.pnlGrid.Margin = new System.Windows.Forms.Padding(1);
             this.pnlGrid.Name = "pnlGrid";
-            this.pnlGrid.Size = new System.Drawing.Size(654, 479);
+            this.pnlGrid.Size = new System.Drawing.Size(436, 318);
             this.pnlGrid.TabIndex = 1;
             // 
             // tlpButtons
@@ -136,23 +136,23 @@ namespace QLTV
             this.tlpButtons.Controls.Add(this.btnCancel, 1, 1);
             this.tlpButtons.Controls.Add(this.btnClose, 2, 1);
             this.tlpButtons.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpButtons.Location = new System.Drawing.Point(2, 365);
-            this.tlpButtons.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpButtons.Location = new System.Drawing.Point(1, 241);
+            this.tlpButtons.Margin = new System.Windows.Forms.Padding(1);
             this.tlpButtons.Name = "tlpButtons";
             this.tlpButtons.RowCount = 2;
             this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tlpButtons.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tlpButtons.Size = new System.Drawing.Size(432, 161);
+            this.tlpButtons.Size = new System.Drawing.Size(289, 108);
             this.tlpButtons.TabIndex = 1;
             // 
             // btnNew
             // 
             this.btnNew.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnNew.Location = new System.Drawing.Point(8, 8);
-            this.btnNew.Margin = new System.Windows.Forms.Padding(8);
+            this.btnNew.Location = new System.Drawing.Point(5, 6);
+            this.btnNew.Margin = new System.Windows.Forms.Padding(5);
             this.btnNew.Name = "btnNew";
-            this.btnNew.Padding = new System.Windows.Forms.Padding(8);
-            this.btnNew.Size = new System.Drawing.Size(126, 63);
+            this.btnNew.Padding = new System.Windows.Forms.Padding(5);
+            this.btnNew.Size = new System.Drawing.Size(84, 42);
             this.btnNew.TabIndex = 0;
             this.btnNew.Tag = "select";
             this.btnNew.Text = "Thêm mới";
@@ -162,11 +162,11 @@ namespace QLTV
             // btnEdit
             // 
             this.btnEdit.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnEdit.Location = new System.Drawing.Point(150, 8);
-            this.btnEdit.Margin = new System.Windows.Forms.Padding(8);
+            this.btnEdit.Location = new System.Drawing.Point(100, 6);
+            this.btnEdit.Margin = new System.Windows.Forms.Padding(5);
             this.btnEdit.Name = "btnEdit";
-            this.btnEdit.Padding = new System.Windows.Forms.Padding(8);
-            this.btnEdit.Size = new System.Drawing.Size(126, 63);
+            this.btnEdit.Padding = new System.Windows.Forms.Padding(5);
+            this.btnEdit.Size = new System.Drawing.Size(84, 42);
             this.btnEdit.TabIndex = 0;
             this.btnEdit.Tag = "select";
             this.btnEdit.Text = "Sửa";
@@ -176,11 +176,11 @@ namespace QLTV
             // btnDelete
             // 
             this.btnDelete.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnDelete.Location = new System.Drawing.Point(292, 8);
-            this.btnDelete.Margin = new System.Windows.Forms.Padding(8);
+            this.btnDelete.Location = new System.Drawing.Point(195, 6);
+            this.btnDelete.Margin = new System.Windows.Forms.Padding(5);
             this.btnDelete.Name = "btnDelete";
-            this.btnDelete.Padding = new System.Windows.Forms.Padding(8);
-            this.btnDelete.Size = new System.Drawing.Size(132, 63);
+            this.btnDelete.Padding = new System.Windows.Forms.Padding(5);
+            this.btnDelete.Size = new System.Drawing.Size(88, 42);
             this.btnDelete.TabIndex = 0;
             this.btnDelete.Tag = "select";
             this.btnDelete.Text = "Xóa";
@@ -190,11 +190,11 @@ namespace QLTV
             // btnSave
             // 
             this.btnSave.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnSave.Location = new System.Drawing.Point(8, 89);
-            this.btnSave.Margin = new System.Windows.Forms.Padding(8);
+            this.btnSave.Location = new System.Drawing.Point(5, 60);
+            this.btnSave.Margin = new System.Windows.Forms.Padding(5);
             this.btnSave.Name = "btnSave";
-            this.btnSave.Padding = new System.Windows.Forms.Padding(8);
-            this.btnSave.Size = new System.Drawing.Size(126, 63);
+            this.btnSave.Padding = new System.Windows.Forms.Padding(5);
+            this.btnSave.Size = new System.Drawing.Size(84, 42);
             this.btnSave.TabIndex = 0;
             this.btnSave.Tag = "confirm";
             this.btnSave.Text = "Lưu";
@@ -204,11 +204,11 @@ namespace QLTV
             // btnCancel
             // 
             this.btnCancel.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnCancel.Location = new System.Drawing.Point(150, 89);
-            this.btnCancel.Margin = new System.Windows.Forms.Padding(8);
+            this.btnCancel.Location = new System.Drawing.Point(100, 60);
+            this.btnCancel.Margin = new System.Windows.Forms.Padding(5);
             this.btnCancel.Name = "btnCancel";
-            this.btnCancel.Padding = new System.Windows.Forms.Padding(8);
-            this.btnCancel.Size = new System.Drawing.Size(126, 63);
+            this.btnCancel.Padding = new System.Windows.Forms.Padding(5);
+            this.btnCancel.Size = new System.Drawing.Size(84, 42);
             this.btnCancel.TabIndex = 0;
             this.btnCancel.Tag = "confirm";
             this.btnCancel.Text = "Bỏ qua";
@@ -218,11 +218,11 @@ namespace QLTV
             // btnClose
             // 
             this.btnClose.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.btnClose.Location = new System.Drawing.Point(292, 89);
-            this.btnClose.Margin = new System.Windows.Forms.Padding(8);
+            this.btnClose.Location = new System.Drawing.Point(195, 60);
+            this.btnClose.Margin = new System.Windows.Forms.Padding(5);
             this.btnClose.Name = "btnClose";
-            this.btnClose.Padding = new System.Windows.Forms.Padding(8);
-            this.btnClose.Size = new System.Drawing.Size(132, 63);
+            this.btnClose.Padding = new System.Windows.Forms.Padding(5);
+            this.btnClose.Size = new System.Drawing.Size(88, 42);
             this.btnClose.TabIndex = 0;
             this.btnClose.Text = "Đóng";
             this.btnClose.UseVisualStyleBackColor = true;
@@ -231,29 +231,29 @@ namespace QLTV
             // txtDescription
             // 
             this.txtDescription.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtDescription.Location = new System.Drawing.Point(184, 62);
-            this.txtDescription.Margin = new System.Windows.Forms.Padding(2);
+            this.txtDescription.Location = new System.Drawing.Point(115, 41);
+            this.txtDescription.Margin = new System.Windows.Forms.Padding(1);
             this.txtDescription.Name = "txtDescription";
-            this.txtDescription.Size = new System.Drawing.Size(246, 35);
+            this.txtDescription.Size = new System.Drawing.Size(173, 29);
             this.txtDescription.TabIndex = 3;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(2, 0);
-            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label2.Location = new System.Drawing.Point(1, 0);
+            this.label2.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(178, 29);
+            this.label2.Size = new System.Drawing.Size(112, 21);
             this.label2.TabIndex = 0;
             this.label2.Text = "Tên thể loại (*):";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(2, 60);
-            this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.label3.Location = new System.Drawing.Point(1, 40);
+            this.label3.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(137, 29);
+            this.label3.Size = new System.Drawing.Size(93, 21);
             this.label3.TabIndex = 1;
             this.label3.Text = "Mô tả thêm:";
             // 
@@ -267,22 +267,22 @@ namespace QLTV
             this.tlpInputs.Controls.Add(this.txtCategoryName, 1, 0);
             this.tlpInputs.Controls.Add(this.txtDescription, 1, 1);
             this.tlpInputs.Dock = System.Windows.Forms.DockStyle.Top;
-            this.tlpInputs.Location = new System.Drawing.Point(2, 2);
-            this.tlpInputs.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpInputs.Location = new System.Drawing.Point(1, 1);
+            this.tlpInputs.Margin = new System.Windows.Forms.Padding(1);
             this.tlpInputs.Name = "tlpInputs";
             this.tlpInputs.RowCount = 2;
-            this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 60F));
+            this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
             this.tlpInputs.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpInputs.Size = new System.Drawing.Size(432, 116);
+            this.tlpInputs.Size = new System.Drawing.Size(289, 77);
             this.tlpInputs.TabIndex = 0;
             // 
             // txtCategoryName
             // 
             this.txtCategoryName.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.txtCategoryName.Location = new System.Drawing.Point(184, 2);
-            this.txtCategoryName.Margin = new System.Windows.Forms.Padding(2);
+            this.txtCategoryName.Location = new System.Drawing.Point(115, 1);
+            this.txtCategoryName.Margin = new System.Windows.Forms.Padding(1);
             this.txtCategoryName.Name = "txtCategoryName";
-            this.txtCategoryName.Size = new System.Drawing.Size(246, 35);
+            this.txtCategoryName.Size = new System.Drawing.Size(173, 29);
             this.txtCategoryName.TabIndex = 2;
             this.txtCategoryName.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtCategoryName_KeyDown);
             // 
@@ -293,13 +293,13 @@ namespace QLTV
             this.tlpLeft.Controls.Add(this.tlpInputs, 0, 0);
             this.tlpLeft.Controls.Add(this.tlpButtons, 0, 1);
             this.tlpLeft.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpLeft.Location = new System.Drawing.Point(2, 2);
-            this.tlpLeft.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpLeft.Location = new System.Drawing.Point(1, 1);
+            this.tlpLeft.Margin = new System.Windows.Forms.Padding(1);
             this.tlpLeft.Name = "tlpLeft";
             this.tlpLeft.RowCount = 2;
             this.tlpLeft.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpLeft.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 165F));
-            this.tlpLeft.Size = new System.Drawing.Size(436, 528);
+            this.tlpLeft.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 110F));
+            this.tlpLeft.Size = new System.Drawing.Size(291, 350);
             this.tlpLeft.TabIndex = 0;
             // 
             // tlpContent
@@ -310,38 +310,38 @@ namespace QLTV
             this.tlpContent.Controls.Add(this.tlpLeft, 0, 0);
             this.tlpContent.Controls.Add(this.tlpRight, 1, 0);
             this.tlpContent.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlpContent.Location = new System.Drawing.Point(5, 83);
-            this.tlpContent.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpContent.Location = new System.Drawing.Point(4, 57);
+            this.tlpContent.Margin = new System.Windows.Forms.Padding(1);
             this.tlpContent.Name = "tlpContent";
             this.tlpContent.RowCount = 1;
             this.tlpContent.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpContent.Size = new System.Drawing.Size(1102, 532);
+            this.tlpContent.Size = new System.Drawing.Size(733, 352);
             this.tlpContent.TabIndex = 1;
             // 
             // lblTitle
             // 
-            this.lblTitle.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblTitle.AutoSize = true;
+            this.lblTitle.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitle.Location = new System.Drawing.Point(2, 17);
-            this.lblTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTitle.Location = new System.Drawing.Point(0, 0);
+            this.lblTitle.Margin = new System.Windows.Forms.Padding(1, 0, 1, 0);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Padding = new System.Windows.Forms.Padding(11, 8, 0, 0);
-            this.lblTitle.Size = new System.Drawing.Size(334, 37);
+            this.lblTitle.Padding = new System.Windows.Forms.Padding(7, 5, 0, 0);
+            this.lblTitle.Size = new System.Drawing.Size(206, 26);
             this.lblTitle.TabIndex = 0;
             this.lblTitle.Text = "QUẢN LÝ THỂ LOẠI SÁCH";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pnlHeader
             // 
-            this.pnlHeader.Controls.Add(this.lblTitle);
             this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(128)))), ((int)(((byte)(185)))));
+            this.pnlHeader.Controls.Add(this.lblTitle);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlHeader.Location = new System.Drawing.Point(5, 5);
-            this.pnlHeader.Margin = new System.Windows.Forms.Padding(2);
+            this.pnlHeader.Location = new System.Drawing.Point(4, 4);
+            this.pnlHeader.Margin = new System.Windows.Forms.Padding(1);
             this.pnlHeader.Name = "pnlHeader";
-            this.pnlHeader.Size = new System.Drawing.Size(1102, 71);
+            this.pnlHeader.Size = new System.Drawing.Size(733, 48);
             this.pnlHeader.TabIndex = 0;
             // 
             // tlpRoot
@@ -353,24 +353,24 @@ namespace QLTV
             this.tlpRoot.Controls.Add(this.tlpContent, 0, 1);
             this.tlpRoot.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tlpRoot.Location = new System.Drawing.Point(0, 0);
-            this.tlpRoot.Margin = new System.Windows.Forms.Padding(2);
+            this.tlpRoot.Margin = new System.Windows.Forms.Padding(1);
             this.tlpRoot.Name = "tlpRoot";
             this.tlpRoot.RowCount = 2;
-            this.tlpRoot.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 75F));
+            this.tlpRoot.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 50F));
             this.tlpRoot.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlpRoot.Size = new System.Drawing.Size(1112, 620);
+            this.tlpRoot.Size = new System.Drawing.Size(741, 413);
             this.tlpRoot.TabIndex = 1;
             // 
             // frmCategory
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(144F, 144F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1112, 620);
+            this.ClientSize = new System.Drawing.Size(741, 413);
             this.Controls.Add(this.tlpRoot);
             this.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(2);
+            this.Margin = new System.Windows.Forms.Padding(1);
             this.Name = "frmCategory";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmCategory";
